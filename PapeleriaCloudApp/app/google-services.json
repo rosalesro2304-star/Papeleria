@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "108678478183",
+    "project_id": "papeleriacloud-326e1",
+    "storage_bucket": "papeleriacloud-326e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:108678478183:android:b5b48212f6877630e2d7c2",
+        "android_client_info": {
+          "package_name": "com.example.papeleriacloud"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "108678478183-9h0fgalb65rq7lccnbmenpapjq2mklgm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.papeleriacloud",
+            "certificate_hash": "da422f27cf22b5d822195ec47f22c2f005c90b7a"
+          }
+        },
+        {
+          "client_id": "108678478183-4k3571s6b0kviq52i9ogfe0kr9ktt15t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG9YZdtG_aLagRPcBsM_fYQcy_uXu0brM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "108678478183-4k3571s6b0kviq52i9ogfe0kr9ktt15t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
